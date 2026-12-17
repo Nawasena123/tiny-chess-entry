@@ -10,3 +10,6 @@ A chess engine in 4 KB of Python for make.fun's tiny-chess-01 bounty.
 - a fixed node budget spread over the trial: no clock, same moves every run
 
 `main.py` is the LZMA-packed engine (made with `makefun compress`). MIT licensed.
+
+
+PR trigger test line.
